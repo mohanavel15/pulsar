@@ -137,7 +137,7 @@ const DefaultHandler = struct {
 
     fn handlers(self: *Self) rv32ima.Handlers {
         return rv32ima.Handlers{
-            .context = self,
+            .ptr = self,
             .vtable = .{
                 .post_exec = Self.post_exec,
                 .control_load = Self.control_load,
